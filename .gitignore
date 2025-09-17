@@ -1,0 +1,64 @@
+# Node.js
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+jspm_packages/
+
+# Build outputs
+build/
+dist/
+.out/
+.next/
+.next-static/
+.next-cache/
+.vercel/
+.turbo/
+parcel-cache/
+.parcel-cache/
+.cache/
+coverage/
+
+# Tooling
+.eslintcache
+.stylelintcache
+.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Misc
+*.swp
+*.swo
+*.orig
+*.rej
+
+# Lock files (optional, keep the one your team uses)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
